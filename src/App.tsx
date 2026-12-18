@@ -18,6 +18,14 @@ const ministries = [
   { title: 'Hospitality & Volunteers', text: 'Welcome visitors and help prepare for church gatherings.' },
 ];
 
+const ministriesTi = [
+  { title: 'ትምህርቲ ሰንበት & ክርስቲያናዊ ትምህርቲ', text: 'ቅዱሳት መጻሕፍቲ፣ ኦርቶዶክሳዊ ትምህርቲን ምስጢራትን ንመሃር።' },
+  { title: 'መንእሰያትን ዓበይቲ መንእሰያትን', text: 'ብምኽሪ፣ ሕብረትን ኣገልግሎትን ዕርክነት ንሃንጽ።' },
+  { title: 'መዘምራን & ቅዱሳት መዝሙራት', text: 'ኣብ ኣምልኾ ዝጥቀሙ መዝሙራት ንመሃርን ንዘምርን።' },
+  { title: 'ማሕበራዊ ኣገልግሎት', text: 'ንሕሙማት ንበጽሕ፣ ንደለዩ ጎረባብቲ ንሕግዝ፣ ኣብ ምጽዋት ንሳተፍ።' },
+  { title: 'ምቕባል ኣጋይሽ & ተወለንተኛታት', text: 'ንኣጋይሽ ንቕበልን ንምድላው ኣኼባታት ቤተ ክርስቲያን ንሕግዝን።' },
+];
+
 const beliefs = [
   ['Faith in the Holy Trinity', 'We believe in one God: Father, Son, and Holy Spirit.'],
   ['Jesus Christ, Our Savior', 'We confess our Lord Jesus Christ as fully divine and fully human, united in one incarnate nature of the Word.'],
@@ -29,6 +37,17 @@ const beliefs = [
   ['Unity & Spiritual Heritage', 'We nurture unity within our church and preserve our sacred languages, hymns, and Ethiopian Orthodox Tewahedo heritage.'],
 ];
 
+const beliefsTi = [
+  ['እምነት ቅድስቲ ስላሴ', 'ኣብ ሓደ ኣምላኽ፣ ኣብ፣ ወልድን መንፈስ ቅዱስን ንኣምን።'],
+  ['የሱስ ክርስቶስ መድሓኒና', 'ጎይታና የሱስ ክርስቶስ ምሉእ ኣምላኽን ምሉእ ሰብን ከም ዝኾነ ንኣምን።'],
+  ['ቅዱሳት መጻሕፍቲ & ስርዓተ ሓዋርያት', 'እምነትናን ኣምልኾናን ኣብ ቅዱሳት መጻሕፍቲን ትምህርቲ ሓዋርያትን ኣቦታት ቤተ ክርስቲያንን ዝተመስረተ እዩ።'],
+  ['ምስጢራዊ ህይወት & ኣምልኾ', 'ብምስጢራት ቤተ ክርስቲያን፣ ቅዳሴ፣ ጸሎት፣ ጾምን ንስሓን ኣብ እምነት ንዓቢ።'],
+  ['ክብሪ ንድንግል ማርያም & ቅዱሳን', 'ንብጽዕቲ ድንግል ማርያምን ንቅዱሳንን ነኽብር።'],
+  ['ፍቕርን ኣገልግሎትን', 'ብልግሲ፣ ምቕባል ኣጋይሽን ምሕጋዝ ጎረባብትናን ፍቕሪ ክርስቶስ ንገልጽ።'],
+  ['ስድራቤትን መንእሰያትን', 'ስድራቤታትን ቆልዑን መንእሰያትን ኣብ ኦርቶዶክሳዊ እምነት ክዓብዩ ንሕግዝ።'],
+  ['ሓድነት & መንፈሳዊ ቅርሲ', 'ሓድነት ንንሕብር፣ ቅዱሳት ቋንቋታትናን መዝሙራትናን ቅርሲ ኦርቶዶክስ ተዋሕዶን ንሕሉ።'],
+];
+
 const seasonalPrograms = [
   'Great Lent, Holy Week, & Fasika',
   'Advent Fast & Genna',
@@ -38,11 +57,20 @@ const seasonalPrograms = [
   'Meskel',
 ];
 
+const seasonalProgramsTi = ['ዓብዪ ጾም፣ ሰሙነ ሕማማት & ፋሲካ', 'ጾመ ኣዳም & ልደት', 'ጥምቀት', 'ፍልሰታ', 'ማሕሌተ ጽጌ', 'መስቀል'];
+
 const givingFunds = [
   { title: 'Membership Fee', text: 'Pay your church membership fee.' },
   { title: 'General Offering', text: 'Support the everyday needs and ministries of the parish.' },
   { title: 'Building Fund', text: 'Support the care and improvement of our church facilities.' },
   { title: 'Special Campaigns', text: 'Contribute to a designated parish campaign.' },
+];
+
+const givingFundsTi = [
+  { title: 'ክፍሊት ኣባልነት', text: 'ክፍሊት ኣባልነት ቤተ ክርስቲያንኩም ክፈሉ።' },
+  { title: 'ሓፈሻዊ ምጽዋት', text: 'ዕለታዊ ድሌታትን ኣገልግሎታትን ቤተ ክርስቲያን ንምድጋፍ።' },
+  { title: 'ፈንድ ህንጻ', text: 'ንክንክንን ምምሕያሽን ኣባይቲ ቤተ ክርስቲያን ንምድጋፍ።' },
+  { title: 'ፍሉይ ዘመተ', text: 'ንፍሉይ ፕሮጀክት ወይ ዘመተ ቤተ ክርስቲያን ኣበርክቱ።' },
 ];
 
 const gallery = [
@@ -57,11 +85,39 @@ const gallery = [
   'A welcoming church family',
 ];
 
+const galleryTi = ['ማሕበረሰብ ኣብ ኣምልኾ', 'ጽባቐ ቅዱስ ባህሊ', 'እምነት ካብ ወለዶ ናብ ወለዶ', 'ቅዱስ ኣምልኾን ጸሎትን', 'ቆልዑ ኣብ እምነት ይዓብዩ', 'ሓጎስ ሕብረት', 'ባህሊ ንደቂ ወለዶ ዝተላለፈ', 'ብፍቕሪ ምግልጋል', 'ሓጎስ ዝመልኦ ስድራቤት'];
+
 const MAPS_URL = 'https://www.google.com/maps/search/?api=1&query=2040+Braeburn+Circle+SE+Atlanta+GA+30316';
+
+const translations = {
+  en: {
+    language: 'Language', brand: 'Debre Tsion Church', brandSub: 'Orthodox Tewahedo Church of Tigray, Atlanta', navParish: 'Our Parish', navFaith: 'Our Faith', navWorship: 'Worship Schedule', navEvents: 'Feasts & Events', navMinistries: 'Ministries', navGallery: 'Photo Gallery', navContact: 'Contact Us', navGive: 'Donate Online',
+    heroEyebrow: 'A spiritual home in Atlanta', heroLine1: 'Come as you', heroLine2: 'are.', heroLine3: 'Worship with us.', heroSub: 'A welcoming Orthodox Tewahedo community rooted in prayer, sacred tradition, and a love that reaches every generation.', planVisit: 'Plan your first visit', learnStory: 'Learn our story', stripStrong: 'Sunday worship', stripText: 'Morning Prayers & Matins, Sunday at 5:00 AM Eastern Time', seeSchedule: 'See schedule',
+    aboutTitle: 'About our church', aboutIntro: 'The parish began in Atlanta in 1998. Its mission is to share the Gospel of Jesus Christ and pass on the Orthodox Tewahedo faith through prayer, the Holy Sacraments, Christian education, and service to the community.', history: 'Church history and tradition', historyOne: 'Our parish began when founding clergy and families came together in Atlanta to establish a place of worship. The congregation first gathered at a local location and later moved to its current home. Important milestones include the first Divine Liturgy, parish establishment, church construction, and property acquisition.', historyTwo: 'Scripture and Apostolic Tradition guide the church’s worship. Parish life includes the Divine Liturgy, prayer, fasting, and honoring the Virgin Mary and the saints.', mission: 'Our mission & vision', missionOne: 'Our mission is to share the Gospel of Jesus Christ, uphold the faith and sacred traditions of the Ethiopian Orthodox Tewahedo Church, and nurture spiritual growth through worship, prayer, the Holy Sacraments, and Christian education. We serve our community with love, strengthen families, and guide the next generation in the Orthodox faith.', missionTwo: 'Our vision is to be a welcoming spiritual home where people grow closer to God, worship together in unity, and live out their faith through compassion and service, preserving our Orthodox Tewahedo heritage and passing it faithfully to future generations.', clergy: 'Clergy & leadership', pastoral: 'A pastoral welcome', welcome: 'Welcome to Debre Tsion Kidist Mariam and Abune Aragawi. Whether you are visiting for the first time or returning to worship with us, we invite you to join us for Kidase, learn the Orthodox Tewahedo faith with your family, and serve our neighbors in the love of Christ.', blessing: 'We invite you and your family to join us in prayer, fellowship, and service. May our Lord Jesus Christ grant you peace and bless your home.',
+    faithTitle: 'Our faith & beliefs', faithIntro: 'Rooted in Scripture, Apostolic Tradition, and the teaching of the Ethiopian Orthodox Tewahedo Church.', worshipTitle: 'Worship schedule', worshipIntro: 'Weekly services, Eastern Time, worship in Tigrinya and English', sunday: 'Sunday worship', prayer: 'Prayer & teaching', special: 'Special services', matins: 'Morning Prayers & Matins, Sunday at 5:00 AM ET', kidase: 'Divine Liturgy (Kidase), Sunday at 6:30 AM', sundaySchool: 'Children’s & Youth Sunday School, Sunday at 9:00 AM', prayerMeeting: 'Prayer meeting, Thursday at 9:00 PM', bibleStudy: 'Bible study and spiritual teaching, by announcement', specialText: 'Feast-day and annual parish celebrations, baptisms, weddings, confession, and memorial services.', seasonalLink: 'See seasonal programs', scheduleNote: 'Service times can vary on feast days.', confirm: 'Confirm the liturgy time with the church',
+    eventsTitle: 'Events & announcements', seasonal: 'Seasonal worship', upcoming: 'Upcoming dates', upcomingText: 'Contact the church for confirmed feast-day dates and program times.', upcomingLink: 'Ask about upcoming events', ministriesTitle: 'Ministries & groups', ministryLink: 'Ask about joining a ministry', galleryTitle: 'Media gallery', visitTitle: 'Plan your first visit', visitIntro: 'Join us for prayer and worship in Tigrinya and English. You can find the Sunday schedule above and confirm the Kidase start time with the church office.', address: 'Address and directions', expect: 'What to expect', faqKidase: 'What is Kidase?', faqKidaseText: 'Kidase is the Divine Liturgy. The service includes prayers, hymns, Scripture readings, and the celebration of Holy Communion.', faqCommunion: 'Can I receive Holy Communion?', faqCommunionText: 'Speak with a priest before receiving Communion. The priest can guide you on participation and preparation.', faqSchool: 'Is there Sunday School?', faqSchoolText: 'The parish schedule lists Sunday School for children and youth at 9:00 AM. Contact the church office for class and enrollment details.', contactTitle: 'Contact & directions', directions: 'Get directions', send: 'Send a message', phone: 'Phone', optional: '(optional)', help: 'How can we help?', sending: 'Sending…', sendMessage: 'Send your message', success: 'Thank you. Your message has been sent to the church office.', error: 'We could not send your message right now. Please email the church office directly.', giveTitle: 'Give to the church', giveIntro: 'Support worship, Christian education, and the life of our parish.', online: 'Online giving', secure: 'Choose a donation fund or Membership Fee, then continue to a secure checkout to complete your payment.', givingStatus: 'Online giving is coming soon.', contactGiving: 'Contact the church about giving', coming: 'Coming soon', footer: '© 2026 Debre Tsion Kidist Mariam & Abune Aragawi',
+  },
+  ti: {
+    language: 'ቋንቋ', brand: 'ደብረ ጽዮን ቤተ ክርስቲያን', brandSub: 'ኢትዮጵያዊት ኦርቶዶክስ ተዋሕዶ ቤተ ክርስቲያን ትግራይ፣ ኣትላንታ', navParish: 'ቤተ ክርስቲያንና', navFaith: 'እምነትና', navWorship: 'መደብ ኣምልኾ', navEvents: 'በዓላትን ፍጻመታትን', navMinistries: 'ኣገልግሎታት', navGallery: 'ማዕከል ስእሊ', navContact: 'ርኸቡና', navGive: 'ብኢንተርኔት ወፍዩ',
+    heroEyebrow: 'መንፈሳዊ ቤት ኣብ ኣትላንታ', heroLine1: 'ከም ዘለኻ', heroLine2: 'ንዓ.', heroLine3: 'ምሳና ኣምልኽ.', heroSub: 'ብጸሎት፣ ቅዱስ ባህሊን ንኹሉ ወለዶ ዝበጽሕ ፍቕርን ዝተመስረተ ኦርቶዶክሳዊ ተዋሕዶ ማሕበረሰብ።', planVisit: 'ናይ መጀመርታ ምብጻሕካ ውጥን', learnStory: 'ታሪኽና ፍለጥ', stripStrong: 'ናይ ሰንበት ኣምልኾ', stripText: 'ጸሎተ ንግሆ & ማሕሌት፣ ሰንበት 5:00 ቅ.ቀ. ሰዓት ምብራቕ', seeSchedule: 'መደብ ርአ',
+    aboutTitle: 'ብዛዕባ ቤተ ክርስቲያንና', aboutIntro: 'ቤተ ክርስቲያንና ኣብ 1998 ኣብ ኣትላንታ ተመስሪታ። ተልእኾኣ ወንጌል የሱስ ክርስቶስ ምክፋልን እምነት ኦርቶዶክስ ተዋሕዶ ብጸሎት፣ ቅዱሳት ምስጢራት፣ ክርስቲያናዊ ትምህርትን ኣገልግሎትን ምምሕልላፍን እዩ።', history: 'ታሪኽን ባህልን ቤተ ክርስቲያን', historyOne: 'መስረትቲ ካህናትን ስድራቤታትን ኣብ ኣትላንታ ተኣኪቦም ቦታ ኣምልኾ ኣቑሞም። እታ ማሕበረሰብ ኣብ ናይ ከባቢ ቦታ ጀሚራ ድሕሪኡ ናብ ሎሚ ዘለዋ ቤት ተሰጋጊራ።', historyTwo: 'ቅዱሳት መጻሕፍቲን ስርዓተ ሓዋርያትን ኣምልኾ ቤተ ክርስቲያን ይምርሑ። ህይወት ማሕበረሰብ ቅዳሴ፣ ጸሎት፣ ጾምን ክብሪ ንድንግል ማርያምን ቅዱሳንን ይሓትት።', mission: 'ተልእኾና & ራእይና', missionOne: 'ተልእኾና ወንጌል የሱስ ክርስቶስ ምክፋል፣ እምነትን ቅዱስ ባህልን ቤተ ክርስቲያን ኦርቶዶክስ ተዋሕዶ ምሕላውን መንፈሳዊ ዕቤት ምምዕባልን እዩ።', missionTwo: 'ራእይና ሰባት ናብ ኣምላኽ ዝቐርቡሉ፣ ብሓድነት ዝኣልዩሉን እምነቶም ብምሕረትን ኣገልግሎትን ዝነብሩሉን መንፈሳዊ ቤት ምዃን እዩ።', clergy: 'ካህናት & መሪሕነት', pastoral: 'ናይ ኣባ መልእኽቲ', welcome: 'ናብ ደብረ ጽዮን ቅድስት ማርያምን ኣቡነ ኣራጋዊን እንቋዕ ብደሓን መጻእኩም። ንመጀመርታ ግዜ ትመጽኡ ትኹኑ ወይ ናብ ኣምልኾ ትምለሱ፣ ንቅዳሴ ክትጽንበሩና ንዕድመኩም።', blessing: 'ንዓኹምን ስድራቤትኩምን ኣብ ጸሎት፣ ሕብረትን ኣገልግሎትን ክትጽንበሩና ንዕድም። ጎይታና የሱስ ክርስቶስ ሰላም ይሃብኩም።',
+    faithTitle: 'እምነትና & እምነታትና', faithIntro: 'ኣብ ቅዱሳት መጻሕፍቲ፣ ስርዓተ ሓዋርያትን ትምህርቲ ኦርቶዶክስ ተዋሕዶን ዝተመስረተ።', worshipTitle: 'መደብ ኣምልኾ', worshipIntro: 'ሰሙናዊ ኣገልግሎታት፣ ብሰዓት ምብራቕ፣ ኣምልኾ ብትግርኛን እንግሊዝኛን', sunday: 'ናይ ሰንበት ኣምልኾ', prayer: 'ጸሎት & ትምህርቲ', special: 'ፍሉያት ኣገልግሎታት', matins: 'ጸሎተ ንግሆ & ማሕሌት፣ ሰንበት 5:00 ቅ.ቀ.', kidase: 'ቅዳሴ፣ ሰንበት 6:30 ቅ.ቀ.', sundaySchool: 'ትምህርቲ ሰንበት ንቆልዑን መንእሰያትን፣ ሰንበት 9:00 ቅ.ቀ.', prayerMeeting: 'ኣኼባ ጸሎት፣ ሓሙስ 9:00 ምሸት', bibleStudy: 'መጽሓፍ ቅዱስን መንፈሳዊ ትምህርትን፣ ብሓበሬታ', specialText: 'በዓላት ጎይታን ዓመታዊ በዓላት ማሕበረሰብን፣ ጥምቀት፣ መርዓ፣ ንስሓን ዝኽሪ ሓዘንን።', seasonalLink: 'ፕሮግራማት ወቕቲ ርአ', scheduleNote: 'ኣብ በዓላት ሰዓታት ኣገልግሎት ክልወጡ ይኽእሉ።', confirm: 'ሰዓት ቅዳሴ ካብ ቤተ ክርስቲያን ኣረጋግጹ',
+    eventsTitle: 'ፍጻመታት & ሓበሬታታት', seasonal: 'ናይ ወቕቲ ኣምልኾ', upcoming: 'ዝመጹ ዕለታት', upcomingText: 'ንዝተረጋገጹ ዕለታት በዓላትን ሰዓታት ፕሮግራምን ቤተ ክርስቲያን ርኸቡ።', upcomingLink: 'ብዛዕባ ፍጻመታት ሕተቱ', ministriesTitle: 'ኣገልግሎታትን ጉጅለታትን', ministryLink: 'ብዛዕባ ኣገልግሎት ሕተቱ', galleryTitle: 'ማዕከል ስእሊ', visitTitle: 'ናይ መጀመርታ ምብጻሕካ ውጥን', visitIntro: 'ኣብ ጸሎትን ኣምልኾን ብትግርኛን እንግሊዝኛን ተጸንበሩና። መደብ ሰንበት ኣብ ላዕሊ ኣሎ፣ ሰዓት ቅዳሴ ካብ ቤተ ክርስቲያን ኣረጋግጹ።', address: 'ኣድራሻን ኣካይዳን', expect: 'እንታይ ክትጽበዩ ትኽእሉ', faqKidase: 'ቅዳሴ እንታይ እዩ?', faqKidaseText: 'ቅዳሴ እዩ። እቲ ኣገልግሎት ጸሎት፣ መዝሙር፣ ንባብ ቅዱሳት መጻሕፍቲን ምቕባል ቅዱስ ቁርባንን የጠቓልል።', faqCommunion: 'ቅዱስ ቁርባን ክቕበል ይኽእልዶ?', faqCommunionText: 'ቅድሚ ቁርባን ምቕባልኩም ምስ ካህን ተዛረቡ። ንተሳትፎን ምድላውን መምርሒ ክህበኩም እዩ።', faqSchool: 'ትምህርቲ ሰንበት ኣሎዶ?', faqSchoolText: 'ትምህርቲ ሰንበት ንቆልዑን መንእሰያትን 9:00 ቅ.ቀ. እዩ። ብዛዕባ ክፍልን ምዝገባን ቤተ ክርስቲያን ርኸቡ።', contactTitle: 'ርክብን ኣካይዳን', directions: 'ኣካይዳ ርአ', send: 'መልእኽቲ ስደዱ', phone: 'ስልኪ', optional: '(ኣማራጺ)', help: 'ከመይ ክንሕግዘኩም ንኽእል?', sending: 'ይስደድ ኣሎ…', sendMessage: 'መልእኽቲ ስደዱ', success: 'የቐንየልና። መልእኽትኹም ናብ ቤተ ክርስቲያን ተላኢኹ።', error: 'ሕጂ መልእኽትኹም ክንሰድድ ኣይከኣልናን። በጃኹም ብኢመይል ርኸቡና።', giveTitle: 'ንቤተ ክርስቲያን ወፍዩ', giveIntro: 'ኣምልኾን ክርስቲያናዊ ትምህርትን ህይወት ማሕበረሰብናን ንምድጋፍ።', online: 'ናይ ኢንተርኔት ምውፋይ', secure: 'ፈንድ ምውፋይ ወይ ክፍሊት ኣባልነት ምረጹ፣ እሞ ብውሑስ መንገዲ ክፍሊት ፈጽሙ።', givingStatus: 'ናይ ኢንተርኔት ምውፋይ ቀልጢፉ ክመጽእ እዩ።', contactGiving: 'ብዛዕባ ምውፋይ ርኸቡና', coming: 'ቀልጢፉ ክመጽእ እዩ', footer: '© 2026 ደብረ ጽዮን ቅድስት ማርያም & ኣቡነ ኣራጋዊ',
+  },
+};
+
+type Language = keyof typeof translations;
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [language, setLanguage] = useState<Language>('en');
   const [formStatus, setFormStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
+  const text = translations[language];
+  const localizedMinistries = language === 'ti' ? ministriesTi : ministries;
+  const localizedBeliefs = language === 'ti' ? beliefsTi : beliefs;
+  const localizedSeasonalPrograms = language === 'ti' ? seasonalProgramsTi : seasonalPrograms;
+  const localizedGivingFunds = language === 'ti' ? givingFundsTi : givingFunds;
+  const localizedGallery = language === 'ti' ? galleryTi : gallery;
 
   const closeMenu = () => setMenuOpen(false);
 
@@ -92,21 +148,24 @@ function App() {
           <div className="header-bar">
             <a className="brand" href="#top" onClick={closeMenu}>
               <img src="/images/debre_tsion_church_logo.png" alt="Debre Tsion Kidist Mariam church logo" />
-              <span>Debre Tsion Church<small>Orthodox Tewahedo Church of Tigray, Atlanta</small></span>
+              <span>{text.brand}<small>{text.brandSub}</small></span>
             </a>
-            <button className="menu-toggle" aria-label="Toggle navigation" aria-expanded={menuOpen} aria-controls="primary-navigation" onClick={() => setMenuOpen(!menuOpen)}>
+            <div className="header-tools">
+              <label className="language-picker"><span>{text.language}</span><select value={language} onChange={(event) => setLanguage(event.target.value as Language)} aria-label={text.language}><option value="en">English</option><option value="ti">ትግርኛ</option></select></label>
+              <button className="menu-toggle" aria-label="Toggle navigation" aria-expanded={menuOpen} aria-controls="primary-navigation" onClick={() => setMenuOpen(!menuOpen)}>
               {menuOpen ? <X size={23} /> : <Menu size={23} />}
             </button>
+            </div>
           </div>
           <nav id="primary-navigation" className={menuOpen ? 'site-nav is-open' : 'site-nav'} aria-label="Main navigation">
-            <a href="#about" onClick={closeMenu}>Our Parish</a>
-            <a href="#faith" onClick={closeMenu}>Our Faith</a>
-            <a href="#worship" onClick={closeMenu}>Worship Schedule</a>
-            <a href="#events" onClick={closeMenu}>Feasts & Events</a>
-            <a href="#ministries" onClick={closeMenu}>Ministries</a>
-            <a href="#gallery" onClick={closeMenu}>Photo Gallery</a>
-            <a href="#contact" onClick={closeMenu}>Contact Us</a>
-            <a className="btn btn-nav" href="#give" onClick={closeMenu}>Donate Online</a>
+            <a href="#about" onClick={closeMenu}>{text.navParish}</a>
+            <a href="#faith" onClick={closeMenu}>{text.navFaith}</a>
+            <a href="#worship" onClick={closeMenu}>{text.navWorship}</a>
+            <a href="#events" onClick={closeMenu}>{text.navEvents}</a>
+            <a href="#ministries" onClick={closeMenu}>{text.navMinistries}</a>
+            <a href="#gallery" onClick={closeMenu}>{text.navGallery}</a>
+            <a href="#contact" onClick={closeMenu}>{text.navContact}</a>
+            <a className="btn btn-nav" href="#give" onClick={closeMenu}>{text.navGive}</a>
           </nav>
         </div>
       </header>
@@ -115,20 +174,20 @@ function App() {
         <section className="hero">
           <img className="hero-photo" src="/images/Picture1_Tsion_Mariam.jpg" alt="The church community gathered for worship" />
           <div className="wrap hero-copy">
-            <p className="eyebrow light">A spiritual home in Atlanta</p>
-            <h1>Come as you<br />are.<br /><em>Worship with us.</em></h1>
-            <p className="hero-sub">A welcoming Orthodox Tewahedo community rooted in prayer, sacred tradition, and a love that reaches every generation.</p>
+            <p className="eyebrow light">{text.heroEyebrow}</p>
+            <h1>{text.heroLine1}<br />{text.heroLine2}<br /><em>{text.heroLine3}</em></h1>
+            <p className="hero-sub">{text.heroSub}</p>
             <div className="actions">
-              <a className="btn gold" href="#visit">Plan your first visit <span aria-hidden="true">↗</span></a>
-              <a className="hero-text-link" href="#about">Learn our story <span aria-hidden="true">›</span></a>
+              <a className="btn gold" href="#visit">{text.planVisit} <span aria-hidden="true">↗</span></a>
+              <a className="hero-text-link" href="#about">{text.learnStory} <span aria-hidden="true">›</span></a>
             </div>
           </div>
         </section>
 
         <div className="strip">
           <div className="wrap strip-row">
-            <p><strong>Sunday worship</strong>, Morning Prayers & Matins, Sunday at 5:00 AM Eastern Time</p>
-            <a href="#worship">See schedule</a>
+            <p><strong>{text.stripStrong}</strong>, {text.stripText}</p>
+            <a href="#worship">{text.seeSchedule}</a>
           </div>
         </div>
 
@@ -136,25 +195,25 @@ function App() {
           <div className="wrap split">
             <div>
               <p className="section-num">01</p>
-              <h2>About our church</h2>
-              <p>The parish began in Atlanta in 1998. Its mission is to share the Gospel of Jesus Christ and pass on the Orthodox Tewahedo faith through prayer, the Holy Sacraments, Christian education, and service to the community.</p>
+              <h2>{text.aboutTitle}</h2>
+              <p>{text.aboutIntro}</p>
               <details>
-                <summary>Church history and tradition</summary>
-                <p>Our parish began when founding clergy and families came together in Atlanta to establish a place of worship. The congregation first gathered at a local location and later moved to its current home. Important milestones include the first Divine Liturgy, parish establishment, church construction, and property acquisition.</p>
-                <p>Scripture and Apostolic Tradition guide the church’s worship. Parish life includes the Divine Liturgy, prayer, fasting, and honoring the Virgin Mary and the saints.</p>
+                <summary>{text.history}</summary>
+                <p>{text.historyOne}</p>
+                <p>{text.historyTwo}</p>
               </details>
               <details>
-                <summary>Our mission & vision</summary>
-                <p>Our mission is to share the Gospel of Jesus Christ, uphold the faith and sacred traditions of the Ethiopian Orthodox Tewahedo Church, and nurture spiritual growth through worship, prayer, the Holy Sacraments, and Christian education. We serve our community with love, strengthen families, and guide the next generation in the Orthodox faith.</p>
-                <p>Our vision is to be a welcoming spiritual home where people grow closer to God, worship together in unity, and live out their faith through compassion and service, preserving our Orthodox Tewahedo heritage and passing it faithfully to future generations.</p>
+                <summary>{text.mission}</summary>
+                <p>{text.missionOne}</p>
+                <p>{text.missionTwo}</p>
               </details>
             </div>
             <div className="card welcome-card">
-              <h3>Clergy & leadership</h3>
-              <p className="card-label">A pastoral welcome</p>
-              <p><strong>In the name of the Father, the Son, and the Holy Spirit, one God. Amen.</strong></p>
-              <p>Welcome to Debre Tsion Kidist Mariam and Abune Aragawi. Whether you are visiting for the first time or returning to worship with us, we invite you to join us for Kidase, learn the Orthodox Tewahedo faith with your family, and serve our neighbors in the love of Christ.</p>
-              <p>We invite you and your family to join us in prayer, fellowship, and service. May our Lord Jesus Christ grant you peace and bless your home.</p>
+              <h3>{text.clergy}</h3>
+              <p className="card-label">{text.pastoral}</p>
+              <p><strong>{language === 'en' ? 'In the name of the Father, the Son, and the Holy Spirit, one God. Amen.' : 'ብስም ኣብን ወልድን መንፈስ ቅዱስን፣ ሓደ ኣምላኽ። ኣሜን።'}</strong></p>
+              <p>{text.welcome}</p>
+              <p>{text.blessing}</p>
             </div>
           </div>
         </section>
@@ -162,10 +221,10 @@ function App() {
         <section id="faith" className="section">
           <div className="wrap">
             <p className="section-num">02</p>
-            <h2>Our faith & beliefs</h2>
-            <p className="muted">Rooted in Scripture, Apostolic Tradition, and the teaching of the Ethiopian Orthodox Tewahedo Church.</p>
+            <h2>{text.faithTitle}</h2>
+            <p className="muted">{text.faithIntro}</p>
             <div className="grid">
-              {beliefs.map(([title, text]) => <article className="card" key={title}><h3>{title}</h3><p>{text}</p></article>)}
+              {localizedBeliefs.map(([title, body]) => <article className="card" key={title}><h3>{title}</h3><p>{body}</p></article>)}
             </div>
           </div>
         </section>
@@ -173,43 +232,43 @@ function App() {
         <section id="worship" className="section">
           <div className="wrap">
             <p className="section-num">03</p>
-            <h2>Worship schedule</h2>
-            <p className="muted">Weekly services, Eastern Time, worship in Tigrinya and English</p>
+            <h2>{text.worshipTitle}</h2>
+            <p className="muted">{text.worshipIntro}</p>
             <div className="grid">
               <article className="card">
-                <h3>Sunday worship</h3>
-                <p>Morning Prayers & Matins, Sunday at 5:00 AM ET</p>
-                <p>Divine Liturgy (Kidase), Sunday at 6:30 AM</p>
-                <p>Children’s & Youth Sunday School, Sunday at 9:00 AM</p>
+                <h3>{text.sunday}</h3>
+                <p>{text.matins}</p>
+                <p>{text.kidase}</p>
+                <p>{text.sundaySchool}</p>
               </article>
               <article className="card">
-                <h3>Prayer & teaching</h3>
-                <p>Prayer meeting, Thursday at 9:00 PM</p>
-                <p>Bible study and spiritual teaching, by announcement</p>
+                <h3>{text.prayer}</h3>
+                <p>{text.prayerMeeting}</p>
+                <p>{text.bibleStudy}</p>
               </article>
               <article className="card">
-                <h3>Special services</h3>
-                <p>Feast-day and annual parish celebrations, baptisms, weddings, confession, and memorial services.</p>
-                <p><a href="#events">See seasonal programs</a></p>
+                <h3>{text.special}</h3>
+                <p>{text.specialText}</p>
+                <p><a href="#events">{text.seasonalLink}</a></p>
               </article>
             </div>
-            <p className="muted schedule-note">Service times can vary on feast days. <a href="#contact">Confirm the liturgy time with the church</a> before your visit.</p>
+            <p className="muted schedule-note">{text.scheduleNote} <a href="#contact">{text.confirm}</a> {language === 'en' ? 'before your visit.' : 'ቅድሚ ምብጻሕኩም።'}</p>
           </div>
         </section>
 
         <section id="events" className="section">
           <div className="wrap">
             <p className="section-num">04</p>
-            <h2>Events & announcements</h2>
+            <h2>{text.eventsTitle}</h2>
             <div className="grid">
               <article className="card">
-                <h3>Seasonal worship</h3>
-                <ul className="plain-list">{seasonalPrograms.map((title) => <li key={title}>{title}</li>)}</ul>
+                <h3>{text.seasonal}</h3>
+                <ul className="plain-list">{localizedSeasonalPrograms.map((title) => <li key={title}>{title}</li>)}</ul>
               </article>
               <article className="card">
-                <h3>Upcoming dates</h3>
-                <p>Contact the church for confirmed feast-day dates and program times.</p>
-                <p><a href="#contact">Ask about upcoming events</a></p>
+                <h3>{text.upcoming}</h3>
+                <p>{text.upcomingText}</p>
+                <p><a href="#contact">{text.upcomingLink}</a></p>
               </article>
             </div>
           </div>
@@ -218,20 +277,20 @@ function App() {
         <section id="ministries" className="section">
           <div className="wrap">
             <p className="section-num">05</p>
-            <h2>Ministries & groups</h2>
+            <h2>{text.ministriesTitle}</h2>
             <div className="grid">
-              {ministries.map((ministry) => <article className="card" key={ministry.title}><h3>{ministry.title}</h3><p>{ministry.text}</p></article>)}
+              {localizedMinistries.map((ministry) => <article className="card" key={ministry.title}><h3>{ministry.title}</h3><p>{ministry.text}</p></article>)}
             </div>
-            <p className="section-cta"><a href="#contact">Ask about joining a ministry</a></p>
+            <p className="section-cta"><a href="#contact">{text.ministryLink}</a></p>
           </div>
         </section>
 
         <section id="gallery" className="section">
           <div className="wrap">
             <p className="section-num">06</p>
-            <h2>Media gallery</h2>
+            <h2>{text.galleryTitle}</h2>
             <div className="grid parish-gallery">
-              {gallery.map((label, index) => (
+              {localizedGallery.map((label, index) => (
                 <figure key={label}>
                   <img src={`/images/Picture${index + 1}_Tsion_Mariam.jpg`} alt={label} loading="lazy" decoding="async" />
                   <figcaption>{label}</figcaption>
@@ -245,24 +304,24 @@ function App() {
           <div className="wrap split">
             <div>
               <p className="section-num">07</p>
-              <h2>Plan your first visit</h2>
-              <p>Join us for prayer and worship in Tigrinya and English. You can find the Sunday schedule above and confirm the Kidase start time with the church office.</p>
+              <h2>{text.visitTitle}</h2>
+              <p>{text.visitIntro}</p>
               <p><strong>2040 Braeburn Circle SE</strong><br />Atlanta, GA 30316</p>
-              <a className="btn" href={MAPS_URL} target="_blank" rel="noreferrer">Address and directions</a>
+              <a className="btn" href={MAPS_URL} target="_blank" rel="noreferrer">{text.address}</a>
             </div>
             <div className="card">
-              <h3>What to expect</h3>
+              <h3>{text.expect}</h3>
               <details>
-                <summary>What is Kidase?</summary>
-                <p>Kidase is the Divine Liturgy. The service includes prayers, hymns, Scripture readings, and the celebration of Holy Communion.</p>
+                <summary>{text.faqKidase}</summary>
+                <p>{text.faqKidaseText}</p>
               </details>
               <details>
-                <summary>Can I receive Holy Communion?</summary>
-                <p>Speak with a priest before receiving Communion. The priest can guide you on participation and preparation.</p>
+                <summary>{text.faqCommunion}</summary>
+                <p>{text.faqCommunionText}</p>
               </details>
               <details>
-                <summary>Is there Sunday School?</summary>
-                <p>The parish schedule lists Sunday School for children and youth at 9:00 AM. Contact the church office for class and enrollment details.</p>
+                <summary>{text.faqSchool}</summary>
+                <p>{text.faqSchoolText}</p>
               </details>
             </div>
           </div>
@@ -272,21 +331,21 @@ function App() {
           <div className="wrap split">
             <div>
               <p className="section-num">08</p>
-              <h2>Contact & directions</h2>
+              <h2>{text.contactTitle}</h2>
               <p><strong>2040 Braeburn Circle SE</strong><br />Atlanta, GA 30316</p>
               <p><a className="email-link" href="mailto:atl.debretsiontotc@gmail.com">atl.debretsiontotc@gmail.com</a></p>
-              <p><a href={MAPS_URL} target="_blank" rel="noreferrer">Get directions</a></p>
+              <p><a href={MAPS_URL} target="_blank" rel="noreferrer">{text.directions}</a></p>
             </div>
             <form className="card contact-form" onSubmit={handleSubmit}>
-              <h3>Send a message</h3>
-              <label>Name<input name="name" required placeholder="Your name" /></label>
+              <h3>{text.send}</h3>
+              <label>{language === 'en' ? 'Name' : 'ስም'}<input name="name" required placeholder={language === 'en' ? 'Your name' : 'ስምኩም'} /></label>
               <label>Email<input name="email" type="email" required placeholder="you@example.com" /></label>
-              <label>Phone <span className="optional">(optional)</span><input name="phone" placeholder="Your phone number" /></label>
-              <label>Message<textarea name="message" required placeholder="How can we help?" /></label>
-              <button className="btn" type="submit" disabled={formStatus === 'sending'}>{formStatus === 'sending' ? 'Sending…' : 'Send your message'}</button>
+              <label>{text.phone} <span className="optional">{text.optional}</span><input name="phone" placeholder={language === 'en' ? 'Your phone number' : 'ቁጽሪ ስልኪኹም'} /></label>
+              <label>{language === 'en' ? 'Message' : 'መልእኽቲ'}<textarea name="message" required placeholder={text.help} /></label>
+              <button className="btn" type="submit" disabled={formStatus === 'sending'}>{formStatus === 'sending' ? text.sending : text.sendMessage}</button>
               <p className="form-status" role="status">
-                {formStatus === 'success' && <span className="success">Thank you. Your message has been sent to the church office.</span>}
-                {formStatus === 'error' && <span className="error">We could not send your message right now. Please email the church office directly.</span>}
+                {formStatus === 'success' && <span className="success">{text.success}</span>}
+                {formStatus === 'error' && <span className="error">{text.error}</span>}
               </p>
             </form>
           </div>
@@ -297,21 +356,21 @@ function App() {
             <div className="split">
               <div>
                 <p className="section-num">09</p>
-                <h2>Give to the church</h2>
-                <p>Support worship, Christian education, and the life of our parish.</p>
+                <h2>{text.giveTitle}</h2>
+                <p>{text.giveIntro}</p>
               </div>
               <div className="giving-note">
-                <strong>Online giving</strong>
-                <p>Choose a donation fund or Membership Fee, then continue to a secure checkout to complete your payment.</p>
+                <strong>{text.online}</strong>
+                <p>{text.secure}</p>
               </div>
             </div>
-            <p className="muted giving-status">Online giving is coming soon. <a href="mailto:atl.debretsiontotc@gmail.com">Contact the church about giving</a>.</p>
+            <p className="muted giving-status">{text.givingStatus} <a href="mailto:atl.debretsiontotc@gmail.com">{text.contactGiving}</a>.</p>
             <div className="grid">
-              {givingFunds.map((fund) => (
+              {localizedGivingFunds.map((fund) => (
                 <article className="card" key={fund.title}>
                   <h3>{fund.title}</h3>
                   <p>{fund.text}</p>
-                  <button className="btn" type="button" disabled>Coming soon</button>
+                  <button className="btn" type="button" disabled>{text.coming}</button>
                 </article>
               ))}
             </div>
@@ -321,13 +380,13 @@ function App() {
 
       <footer className="site-footer">
         <div className="wrap footer-bar">
-          <div className="footer-brand">Debre Tsion Kidist Mariam & Abune Aragawi</div>
+          <div className="footer-brand">{text.brand} & Abune Aragawi</div>
           <div className="social-icons">
             <a href="#contact" aria-label="Facebook"><Facebook size={17} /></a>
             <a href="#contact" aria-label="Instagram"><Instagram size={17} /></a>
             <a href="#contact" aria-label="YouTube"><Youtube size={17} /></a>
           </div>
-          <span className="footer-copy">© 2026 Debre Tsion Kidist Mariam & Abune Aragawi</span>
+          <span className="footer-copy">{text.footer}</span>
         </div>
       </footer>
     </div>
