@@ -115,13 +115,12 @@ function App() {
         <section className="hero">
           <img className="hero-photo" src="/images/Picture1_Tsion_Mariam.jpg" alt="The church community gathered for worship" />
           <div className="wrap hero-copy">
-            <p className="eyebrow light">Atlanta, Georgia</p>
-            <h1>Welcome to<br />Debre Tsion Church</h1>
-            <p className="hero-sub">Debre Tsion Kidist Mariam & Abune Aragawi Orthodox Tewahedo Church</p>
+            <p className="eyebrow light">A spiritual home in Atlanta</p>
+            <h1>Come as you<br />are.<br /><em>Worship with us.</em></h1>
+            <p className="hero-sub">A welcoming Orthodox Tewahedo community rooted in prayer, sacred tradition, and a love that reaches every generation.</p>
             <div className="actions">
-              <a className="btn gold" href="#worship">Worship Schedule</a>
-              <a className="btn secondary" href={MAPS_URL} target="_blank" rel="noreferrer">Get Directions</a>
-              <a className="btn secondary" href="#contact">Contact Us</a>
+              <a className="btn gold" href="#visit">Plan your first visit <span aria-hidden="true">↗</span></a>
+              <a className="hero-text-link" href="#about">Learn our story <span aria-hidden="true">›</span></a>
             </div>
           </div>
         </section>
