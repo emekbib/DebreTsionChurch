@@ -57,6 +57,13 @@ const seasonalPrograms = [
   ['Meskel', 'Celebration of the Finding of the True Cross.'],
 ];
 
+const givingFunds = [
+  { title: 'Membership Fee', text: 'Pay your church membership fee and remain in good standing within the parish.' },
+  { title: 'General Offering', text: 'Support the everyday needs and ministries of the parish.' },
+  { title: 'Building Fund', text: 'Support the care and improvement of our church facilities.' },
+  { title: 'Special Campaigns', text: 'Contribute to a designated parish campaign or project.' },
+];
+
 const gallery = [
   { label: 'A community gathered in worship', src: '/images/Picture1_Tsion_Mariam.jpg' },
   { label: 'The beauty of sacred tradition', src: '/images/Picture2_Tsion_Mariam.jpg' },
@@ -101,7 +108,7 @@ function App() {
   return (
     <div className="site-shell">
       <div className="announcement">
-        <span>Sunday Divine Liturgy begins at 5:00 AM</span>
+        <span>Sunday worship: Morning Prayers & Matins at 5:00 AM ET</span>
         <button onClick={() => scrollTo('visit')}>Plan your visit <ArrowUpRight size={14} /></button>
       </div>
 
@@ -115,6 +122,7 @@ function App() {
           <button onClick={() => scrollTo('worship')}>Worship</button>
           <button onClick={() => scrollTo('ministries')}>Ministries</button>
           <button onClick={() => scrollTo('gallery')}>Gallery</button>
+          <button onClick={() => scrollTo('give')}>Give</button>
           <button className="nav-contact" onClick={() => scrollTo('contact')}>Contact us <ArrowUpRight size={15} /></button>
         </nav>
         <button className="menu-toggle" aria-label="Toggle navigation" aria-expanded={menuOpen} aria-controls="primary-navigation" onClick={() => setMenuOpen(!menuOpen)}>
@@ -171,11 +179,12 @@ function App() {
 
         <section className="worship-section section-pad" id="worship">
           <div className="section-label dark-label"><span>02</span></div>
-          <div className="section-heading-row"><div><p className="eyebrow light">Come and see</p><h2>Worship with<br /><em>us.</em></h2></div><p className="heading-note">We welcome you and your family to join us in worship, prayer, and fellowship at our Ethiopian Orthodox Tewahedo Church.</p></div>
+          <div className="section-heading-row"><div><p className="eyebrow light">Come and see</p><h2>Worship with<br /><em>us.</em></h2></div><p className="heading-note">We welcome you and your family to join us in worship, prayer, and fellowship at our Ethiopian Orthodox Tewahedo Church. Worship is in Tigrinya and English, and all times are Eastern Time.</p></div>
           <div className="service-table">
             <div className="table-head"><span>Weekly services</span><span>Day</span><span>Time</span></div>
             {services.map((service) => <div className="service-row" key={service.name}><strong>{service.name}</strong><span>{service.day}</span><span>{service.time}</span></div>)}
           </div>
+          <p className="schedule-note">Service times can vary on feast days. Please confirm the Divine Liturgy (Kidase) start time with the church office before your visit.</p>
           <div className="worship-footer"><div><Clock3 size={18} /><span>Prayer meetings<br /><strong>Thursday, 9:00 PM</strong></span></div><button className="button button-outline-light" onClick={() => scrollTo('contact')}>Ask about services <ArrowUpRight size={16} /></button></div>
           <div className="worship-programs"><article><p className="eyebrow light">Special services</p><ul><li><strong>Feast-day celebrations</strong>, worship honoring the feasts of our Lord Jesus Christ, the Blessed Virgin Mary, the angels, and the saints.</li><li><strong>Annual parish feast</strong>, a celebration honoring our church’s patron saints, with services and fellowship.</li><li><strong>Sacramental & pastoral services</strong>, including baptisms, weddings, confession, prayers for the sick, and funeral and memorial services.</li></ul></article><article><p className="eyebrow light">Seasonal programs</p><ul>{seasonalPrograms.map(([title, text]) => <li key={title}><strong>{title}</strong>, {text}</li>)}</ul></article></div>
         </section>
@@ -194,9 +203,15 @@ function App() {
           <div className="events-block"><div><p className="eyebrow">Events & announcements</p><h3>Gather with us throughout the year.</h3></div><div><p>Join us for worship, feast-day celebrations, spiritual programs, and community gatherings. Upcoming dates, event details, and seasonal schedules will be shared here as they are confirmed.</p><button className="text-link" onClick={() => scrollTo('contact')}>Ask about upcoming events <ArrowUpRight size={15} /></button></div></div>
         </section>
 
-        <section className="visit-section" id="visit"><div className="visit-card"><div><p className="eyebrow light">You are welcome here</p><h2>Make your first<br /><em>visit easy.</em></h2><p>Planning your first visit? We would love to meet you. Our church family worships in Tigrinya and English, and there is a place for you here.</p></div><div className="visit-details"><div><MapPin size={19} /><span>2040 Braeburn Circle SE<br />Atlanta, GA 30316</span></div><div><Clock3 size={19} /><span>Sunday Divine Liturgy<br /><strong>5:00 AM Eastern Time</strong></span></div><a href="https://www.google.com/maps/search/?api=1&query=2040+Braeburn+Circle+SE+Atlanta+GA+30316" target="_blank" rel="noreferrer">Get directions <ArrowUpRight size={15} /></a></div></div></section>
+        <section className="visit-section" id="visit"><div className="visit-card"><div><p className="eyebrow light">You are welcome here</p><h2>Make your first<br /><em>visit easy.</em></h2><p>Planning your first visit? We would love to meet you. Our church family worships in Tigrinya and English, and there is a place for you here.</p></div><div className="visit-details"><div><MapPin size={19} /><span>2040 Braeburn Circle SE<br />Atlanta, GA 30316</span></div><div><Clock3 size={19} /><span>Sunday worship, Matins & Kidase<br /><strong>5:00 AM & 6:30 AM Eastern Time</strong></span></div><a href="https://www.google.com/maps/search/?api=1&query=2040+Braeburn+Circle+SE+Atlanta+GA+30316" target="_blank" rel="noreferrer">Get directions <ArrowUpRight size={15} /></a></div><div className="visit-expect"><p className="eyebrow light">What to expect</p><ul><li><strong>Kidase is the Divine Liturgy.</strong>The service includes prayers, hymns, Scripture readings, and the celebration of Holy Communion.</li><li><strong>Holy Communion.</strong>If you would like to receive Communion, please speak with a priest before the service. He can guide you on participation and preparation.</li><li><strong>Sunday School.</strong>Children and youth meet at 9:00 AM. Contact the church office for class and enrollment details.</li></ul></div></div></section>
 
         <section className="contact-section section-pad" id="contact"><div className="contact-grid"><div><p className="eyebrow">We would love to hear from you</p><h2>Let’s stay<br /><em>connected.</em></h2><p className="contact-copy">Have a question about worship, church events, or parish life? Write to us in Tigrinya or English.</p><div className="contact-links"><a href="mailto:atl.debretsiontotc@gmail.com"><Mail size={17} /> atl.debretsiontotc@gmail.com</a><span><MapPin size={17} /> 2040 Braeburn Circle SE, Atlanta, GA 30316</span></div></div><form className="contact-form" onSubmit={handleSubmit}><div className="form-row"><label>Name<input name="name" required placeholder="Your name" /></label><label>Email<input name="email" type="email" required placeholder="you@example.com" /></label></div><label>Phone <span>(optional)</span><input name="phone" placeholder="Your phone number" /></label><label>Message<textarea name="message" required rows={4} placeholder="How can we help?" /></label><button className="button button-dark" type="submit" disabled={formStatus === 'sending'}>{formStatus === 'sending' ? 'Sending…' : 'Send your message'} <ArrowUpRight size={16} /></button>{formStatus === 'success' && <p className="form-feedback success">Thank you. Your message has been sent to the church office.</p>}{formStatus === 'error' && <p className="form-feedback error">We could not send your message right now. Please email the church office directly.</p>}</form></div></section>
+        <section className="give-section section-pad" id="give">
+          <div className="section-label"><span>05</span></div>
+          <div className="give-intro"><div><p className="eyebrow">Give to the church</p><h2>Support the life of<br /><em>our parish.</em></h2></div><p className="give-copy">Your generosity supports worship, Christian education, and the daily life of our parish. Choose a fund below, then contact the church office to complete your gift.</p></div>
+          <div className="give-grid">{givingFunds.map((fund, index) => <article className="ministry-card" key={fund.title}><span className="card-number">{String(index + 1).padStart(2, '0')}</span><h3>{fund.title}</h3><p>{fund.text}</p></article>)}</div>
+          <div className="give-footer"><p>Online giving is coming soon.</p><a className="text-link" href="mailto:atl.debretsiontotc@gmail.com">Contact the church about giving <ArrowUpRight size={15} /></a></div>
+        </section>
       </main>
 
       <footer className="site-footer"><div className="footer-brand"><span className="brand-mark"><img className="brand-logo" src="/images/debre_tsion_church_logo.png" alt="Debre Tsion Kidist Mariam church logo" /></span><div><strong>Debre Tsion Kidist Mariam & Abune Aragawi</strong><span>Orthodox Tewahedo Church of Tigray</span></div></div><div className="footer-social"><a href="#contact" aria-label="Facebook"><Facebook size={17} /></a><a href="#contact" aria-label="Instagram"><Instagram size={17} /></a><span>© 2026 Debre Tsion Kidist Mariam</span></div></footer>
