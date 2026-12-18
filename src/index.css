@@ -120,6 +120,11 @@ details[open] summary { margin-bottom: .2rem; }
 .parish-gallery figure:hover img { transform: scale(1.04); }
 .parish-gallery figcaption { padding: .55rem .8rem; color: var(--muted); font-size: .9rem; }
 
+/* Gallery video */
+.parish-video { margin: 0 0 1.6rem; background: #f4ecdc; border-radius: 4px; overflow: hidden; max-width: 860px; }
+.parish-video video { display: block; width: 100%; aspect-ratio: 16/9; background: #241d18; }
+.parish-video figcaption { padding: .55rem .8rem; color: var(--muted); font-size: .9rem; }
+
 /* Visit & contact */
 .schedule-note { margin-top: 1.6rem; }
 .visit-details { margin-top: 1.2rem; }
