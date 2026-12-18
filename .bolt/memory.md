@@ -3,7 +3,7 @@
 ## Product intent & audience
 
 - Custom website for Debre Tsiyon Church (Ethiopian Orthodox Tigrayan parish) to share information with its congregation and the surrounding community.
-- Serves both existing members and first-time visitors; includes visitor-oriented guidance (what to expect at Kidase / Divine Liturgy).
+- Serves existing members and first-time visitors; includes visitor-oriented guidance (what to expect at Kidase / Divine Liturgy).
 
 ## Brand personality & voice
 
@@ -12,21 +12,27 @@
 
 ## Visual design & UX direction
 
-- Palette: wine, gold, and cream.
-- Section labels 01–05 acceptable; plain numbers only, no dashes or decorative lines; understated so the page doesn't feel templated.
-- Ministry cards may retain small item numbering for functional organization.
-- Prefer clean, organic layout patterns over rigidly structured grids with heavy decoration.
+- Reference site (debre-tsion-church-demo…chatgpt.site) is the layout/formatting model: light card-based design with white header (nav under a divider), photo hero with light overlay, gold announcement strip, hairline-separated sections, white cards with gold top edges, expandable Q&A rows, captioned gallery figures, tinted giving section, numbered sections 01–09.
+- Brighter, warmer interpretation requested: reference's dark forest green lifted to a lighter green, with soft gold and cream for an airy feel.
+- Palette: wine, gold, and cream (kept, now paired with lighter green accents from the reference restyle).
+- Ethiopic font loaded to support future Tigrinya text.
+- Keep understated section labeling; plain numbers, no dashes/decorative lines; prefer clean, organic patterns over rigid decorated grids.
 - Stack: Vite + React, Tailwind CSS, Lucide React icons; `@/` path alias for imports.
 
 ## Decisions, constraints & rationale
 
-- Content gap-fill from a reference site (debre-tsion-church-demo…chatgpt.site) added: "Plan your first visit" guidance (Kidase = Divine Liturgy, speak with a priest before Holy Communion, Sunday School at 9:00 AM), worship languages/timezone, a Giving section (Membership Fee, General Offering, Building Fund, Special Campaigns; online giving coming soon; email link), and a "Give" link in the top nav.
-- Schedule disambiguation: Morning Prayers & Matins at 5:00 AM ET; visit section shows both 5:00 AM and 6:30 AM; visitors asked to confirm Kidase start time with the church office (times vary on feast days). Services in Tigrinya and English, Eastern Time.
-- Reference site's admin demo and demo-form notice were excluded as demo-only features.
+- Site replicated from the reference site's structure and wording: nav (Our Parish, Our Faith, Worship Schedule, Feasts & Events, Ministries, Photo Gallery, Contact Us) plus a green "Donate Online" button; hero "Welcome to Debre Tsion Church" with Worship Schedule / Get Directions / Contact Us buttons.
+- Expandable Q&A rows cover church history, mission/vision, and visitor questions (What is Kidase? Holy Communion? Sunday School?).
+- Content from earlier gap-fill retained: Plan your first visit (Kidase = Divine Liturgy, speak with a priest before Holy Communion, Sunday School at 9:00 AM), worship languages/timezone, Giving section (Membership Fee, General Offering, Building Fund, Special Campaigns; each fund marked "Coming soon"; email link), Give link in nav.
+- Schedule: Morning Prayers & Matins at 5:00 AM ET; visit section shows 5:00 AM and 6:30 AM; visitors asked to confirm Kidase start time with the church office (varies on feast days). Services in Tigrinya and English, Eastern Time.
+- Contact form persists messages to the church's Supabase database; keep this backend integration.
+- Reference site's admin demo and demo-form notice excluded as demo-only features.
+- Footer social icons currently link to the contact section pending real page URLs.
 - Global design constraints from `.bolt/prompt` apply (beautiful, non-cookie-cutter, production-worthy; no extra UI/icon packages unless necessary).
 
 ## Open questions & assumptions
 
 - Missing real details still awaited: spiritual father's name, social media links, church phone number.
+- Tigrinya text content not yet supplied (font support is in place).
 - Additional pages beyond the current single page remain unconfirmed.
-- Giving functionality is informational only until online giving is available.
+- Giving is informational only until online giving is available.
