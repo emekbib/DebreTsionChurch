@@ -172,7 +172,7 @@ function App() {
 
       <main>
         <section className="hero">
-          <img className="hero-photo" src="/images/Picture1_Tsion_Mariam.jpg" alt="The church community gathered for worship" />
+          <img className="hero-photo" src="/images/Picture6_Tsion_Mariam.jpg" alt="Clergy and young parishioners gathered for worship" />
           <div className="wrap hero-copy">
             <p className="eyebrow light">{text.heroEyebrow}</p>
             <h1>{text.heroLine1}<br />{text.heroLine2}<br /><em>{text.heroLine3}</em></h1>
