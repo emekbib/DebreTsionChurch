@@ -83,9 +83,23 @@ const gallery = [
   'Tradition carried forward',
   'Serving with devotion',
   'A welcoming church family',
+  'From the parish photo archive',
 ];
 
-const galleryTi = ['ማሕበረሰብ ኣብ ኣምልኾ', 'ጽባቐ ቅዱስ ባህሊ', 'እምነት ካብ ወለዶ ናብ ወለዶ', 'ቅዱስ ኣምልኾን ጸሎትን', 'ቆልዑ ኣብ እምነት ይዓብዩ', 'ሓጎስ ሕብረት', 'ባህሊ ንደቂ ወለዶ ዝተላለፈ', 'ብፍቕሪ ምግልጋል', 'ሓጎስ ዝመልኦ ስድራቤት'];
+const galleryTi = ['ማሕበረሰብ ኣብ ኣምልኾ', 'ጽባቐ ቅዱስ ባህሊ', 'እምነት ካብ ወለዶ ናብ ወለዶ', 'ቅዱስ ኣምልኾን ጸሎትን', 'ቆልዑ ኣብ እምነት ይዓብዩ', 'ሓጎስ ሕብረት', 'ባህሊ ንደቂ ወለዶ ዝተላለፈ', 'ብፍቕሪ ምግልጋል', 'ሓጎስ ዝመልኦ ስድራቤት', 'ካብ ማህደር ስእሊ ቤተ ክርስቲያን'];
+
+const gallerySources = [
+  '/images/Picture1_Tsion_Mariam.jpg',
+  '/images/Picture2_Tsion_Mariam.jpg',
+  '/images/Picture3_Tsion_Mariam.jpg',
+  '/images/Picture4_Tsion_Mariam.jpg',
+  '/images/Picture5_Tsion_Mariam.jpg',
+  '/images/Picture6_Tsion_Mariam.jpg',
+  '/images/Picture7_Tsion_Mariam.jpg',
+  '/images/Picture8_Tsion_Mariam.jpg',
+  '/images/Picture9_Tsion_Mariam.jpg',
+  '/images/image copy 2.png',
+];
 
 const MAPS_URL = 'https://www.google.com/maps/search/?api=1&query=2040+Braeburn+Circle+SE+Atlanta+GA+30316';
 
@@ -293,7 +307,7 @@ function App() {
             <div className="grid parish-gallery">
               {localizedGallery.map((label, index) => (
                 <figure key={label}>
-                  <img src={`/images/Picture${index + 1}_Tsion_Mariam.jpg`} alt={label} loading="lazy" decoding="async" />
+                  <img src={gallerySources[index]} alt={label} loading="lazy" decoding="async" />
                   <figcaption>{label}</figcaption>
                 </figure>
               ))}
