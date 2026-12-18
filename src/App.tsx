@@ -304,10 +304,6 @@ function App() {
           <div className="wrap">
             <p className="section-num">06</p>
             <h2>{text.galleryTitle}</h2>
-            <figure className="parish-video">
-              <video src="/images/parish-video.mp4" controls preload="metadata" />
-              <figcaption>{text.galleryVideo}</figcaption>
-            </figure>
             <div className="grid parish-gallery">
               {localizedGallery.map((label, index) => (
                 <figure key={label}>
@@ -315,6 +311,10 @@ function App() {
                   <figcaption>{label}</figcaption>
                 </figure>
               ))}
+              <figure className="parish-video">
+                <video src="/images/parish-video.mp4" controls preload="metadata" />
+                <figcaption>{text.galleryVideo}</figcaption>
+              </figure>
             </div>
           </div>
         </section>
