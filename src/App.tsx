@@ -26,27 +26,82 @@ const ministriesTi = [
   { title: 'ምቕባል ኣጋይሽ & ተወለንተኛታት', text: 'ንኣጋይሽ ንቕበልን ንምድላው ኣኼባታት ቤተ ክርስቲያን ንሕግዝን።' },
 ];
 
-const beliefs = [
-  ['Faith in the Holy Trinity', 'We believe in one God: Father, Son, and Holy Spirit.'],
-  ['Jesus Christ, Our Savior', 'We confess our Lord Jesus Christ as fully divine and fully human, united in one incarnate nature of the Word.'],
-  ['Holy Scripture & Apostolic Tradition', 'Our faith and worship are rooted in Holy Scripture and the teachings handed down through the Apostles and the Church Fathers.'],
-  ['Sacramental Life & Worship', 'We grow in faith through the Holy Sacraments, the Divine Liturgy, prayer, fasting, and repentance.'],
-  ['Honor for the Virgin Mary & the Saints', 'We honor the Blessed Virgin Mary, Mother of God, and the saints, seeking their intercession.'],
-  ['Love & Service', 'We seek to reflect Christ’s love through generosity, hospitality, care for those in need, and service to our neighbors.'],
-  ['Family & Youth', 'We support families and teach our children and youth to understand, cherish, and practice their Orthodox faith.'],
-  ['Unity & Spiritual Heritage', 'We nurture unity within our church and preserve our sacred languages, hymns, and Ethiopian Orthodox Tewahedo heritage.'],
-];
-
-const beliefsTi = [
-  ['እምነት ቅድስቲ ስላሴ', 'ኣብ ሓደ ኣምላኽ፣ ኣብ፣ ወልድን መንፈስ ቅዱስን ንኣምን።'],
-  ['የሱስ ክርስቶስ መድሓኒና', 'ጎይታና የሱስ ክርስቶስ ምሉእ ኣምላኽን ምሉእ ሰብን ከም ዝኾነ ንኣምን።'],
-  ['ቅዱሳት መጻሕፍቲ & ስርዓተ ሓዋርያት', 'እምነትናን ኣምልኾናን ኣብ ቅዱሳት መጻሕፍቲን ትምህርቲ ሓዋርያትን ኣቦታት ቤተ ክርስቲያንን ዝተመስረተ እዩ።'],
-  ['ምስጢራዊ ህይወት & ኣምልኾ', 'ብምስጢራት ቤተ ክርስቲያን፣ ቅዳሴ፣ ጸሎት፣ ጾምን ንስሓን ኣብ እምነት ንዓቢ።'],
-  ['ክብሪ ንድንግል ማርያም & ቅዱሳን', 'ንብጽዕቲ ድንግል ማርያምን ንቅዱሳንን ነኽብር።'],
-  ['ፍቕርን ኣገልግሎትን', 'ብልግሲ፣ ምቕባል ኣጋይሽን ምሕጋዝ ጎረባብትናን ፍቕሪ ክርስቶስ ንገልጽ።'],
-  ['ስድራቤትን መንእሰያትን', 'ስድራቤታትን ቆልዑን መንእሰያትን ኣብ ኦርቶዶክሳዊ እምነት ክዓብዩ ንሕግዝ።'],
-  ['ሓድነት & መንፈሳዊ ቅርሲ', 'ሓድነት ንንሕብር፣ ቅዱሳት ቋንቋታትናን መዝሙራትናን ቅርሲ ኦርቶዶክስ ተዋሕዶን ንሕሉ።'],
-];
+const faithContent = {
+  en: {
+    traditionTitle: 'Ethiopian Orthodox Tewahedo',
+    traditionText: 'We confess one God, the Father, the Son, and the Holy Spirit. Our Church belongs to the Oriental Orthodox family and receives its faith through Holy Scripture and the Apostolic Tradition handed down in the life of the Church.',
+    pillarsTitle: 'The Five Pillars of Mystery',
+    pillarsIntro: 'These five teachings express central truths of the faith. The Church confesses that Jesus Christ became human for our salvation, died, and rose again.',
+    pillars: [
+      ['The Holy Trinity', 'We worship one God in three Persons, the Father, the Son, and the Holy Spirit. Christ commands His disciples to baptize in the name of the Trinity (Matthew 28:19).'],
+      ['The Incarnation', 'Tewahedo means “made one.” The eternal Word took flesh from the Virgin Mary. Jesus Christ is fully divine and fully human, united in one incarnate nature of God the Word (John 1:14).'],
+      ['Baptism', 'Through water and the Holy Spirit, we are born into new life in Christ and received into the Church (John 3:5).'],
+      ['Holy Communion', 'In the Divine Liturgy we receive the true Body and Blood of Christ and share in His life (John 6:53–56).'],
+      ['The Resurrection', 'Christ’s Resurrection is the ground of our hope. We look for the bodily resurrection of the dead and the life to come (1 Corinthians 15:20–23).'],
+    ],
+    sacramentsTitle: 'The Seven Sacraments',
+    sacramentsIntro: 'The Church calls these sacred rites mysteries because God gives grace through them. Baptism and Holy Communion appear among both the Five Pillars of Mystery and the Seven Sacraments.',
+    sacraments: [
+      ['Baptism', 'New birth through water and the Holy Spirit, into the life of the Church.'],
+      ['Confirmation', 'In chrismation, the newly baptized are anointed with holy chrism and sealed with the gift of the Holy Spirit.'],
+      ['Holy Communion', 'The faithful receive the Body and Blood of Christ in the Eucharist.'],
+      ['Penance', 'Through repentance and confession, the faithful seek forgiveness and reconciliation.'],
+      ['Anointing of the Sick', 'The Church prays and anoints the sick, asking God for mercy, healing, and strength.'],
+      ['Holy Matrimony', 'The Church blesses the union of husband and wife and their shared life in Christ.'],
+      ['Holy Orders', 'Through ordination, a bishop sets apart clergy to serve the Church.'],
+    ],
+    scriptureTitle: 'Scripture & Apostolic Tradition',
+    scriptureText: 'The Ethiopian Orthodox Tewahedo Church traditionally counts 81 books in its biblical canon. The Church reads Scripture within the Apostolic Tradition it has received and shares through teaching, worship, and the lives of its saints.',
+    saintsTitle: 'St. Mary and the saints',
+    saintsText: 'We honor St. Mary as the Mother of God and ask for her prayers. We also honor the saints and ask for their intercession. Our parish is dedicated to Kidist Mariam and Abune Aragawi.',
+    livingTitle: 'Living the faith',
+    living: [
+      ['Divine Liturgy', 'At Kidase, the congregation gathers for prayer, hymns, Scripture readings, and the Eucharist.'],
+      ['Prayer & fasting', 'Fasting accompanies prayer, repentance, and care for others. The Church observes Wednesday and Friday fasts during much of the year, along with seasons such as Great Lent and the Nativity Fast.'],
+      ['Feasts & service', 'Through feasts such as Fasika, Genna, and Timket, the Church commemorates Christ’s Resurrection, Nativity, and Baptism. The life of faith continues in hospitality, Christian education, and care for neighbors.'],
+    ],
+    furtherTitle: 'Further reading',
+    visitTitle: 'Visit or ask a question',
+    visitText: 'Join us in Atlanta or contact the parish with a question about worship, sacraments, or Christian education.',
+  },
+  ti: {
+    traditionTitle: 'ኢትዮጵያዊት ኦርቶዶክስ ተዋሕዶ',
+    traditionText: 'ኣብ ሓደ ኣምላኽ፣ ኣብ፣ ወልድን መንፈስ ቅዱስን ንኣምን። ቤተ ክርስቲያንና ኣባል ስድራ ኦርቶዶክስ ምብራቕ እያ፣ እምነታ ድማ ብቅዱሳት መጻሕፍቲን ኣብ ህይወት ቤተ ክርስቲያን ዝተመሓላለፈ ስርዓተ ሓዋርያትን ትቕበል።',
+    pillarsTitle: 'ሓሙሽተ መሰረታዊ ምስጢራት እምነት',
+    pillarsIntro: 'እዞም ሓሙሽተ ትምህርትታት ማእከላይ ሓቂ እምነትና ይገልጹ። ቤተ ክርስቲያን የሱስ ክርስቶስ ንድሕነትና ሰብ ኮይኑ፣ ሞይቱ ካብ ሞት ከም ዝተንስአ ትኣምን።',
+    pillars: [
+      ['ቅድስቲ ስላሴ', 'ኣብ፣ ወልድን መንፈስ ቅዱስን ዝኾኑ ሰለስተ ኣካላት ዘለዎ ሓደ ኣምላኽ ነምልኽ። ክርስቶስ ደቀ መዛሙርቱ ብስም ስላሴ ከጥምቑ ኣዚዝዎም (ማቴዎስ 28:19)።'],
+      ['ስግደተ ክርስቶስ', 'ተዋሕዶ ማለት “ሓደ ኮይኑ” ማለት እዩ። እቲ ዘለዓለማዊ ቃል ካብ ድንግል ማርያም ስጋ ለበሰ። የሱስ ክርስቶስ ምሉእ ኣምላኽን ምሉእ ሰብን እዩ (ዮሃንስ 1:14)።'],
+      ['ጥምቀት', 'ብማይን ብመንፈስ ቅዱስን ኣብ ክርስቶስ ሓድሽ ህይወት ንውለድ፣ ናብ ቤተ ክርስቲያን ድማ ንቕበል (ዮሃንስ 3:5)።'],
+      ['ቅዱስ ቁርባን', 'ኣብ ቅዳሴ ናይ ክርስቶስ ሓቀኛ ስጋን ደምን ንቕበል፣ ኣብ ህይወቱ ድማ ንካፈል (ዮሃንስ 6:53–56)።'],
+      ['ትንሳኤ', 'ትንሳኤ ክርስቶስ መሰረት ተስፋና እዩ። ትንሳኤ ስጋ ምዉታትን ህይወት ዘለኣለምን ንጽበ (1 ቆሮንቶስ 15:20–23)።'],
+    ],
+    sacramentsTitle: 'ሸውዓተ ምስጢራት ቤተ ክርስቲያን',
+    sacramentsIntro: 'ቤተ ክርስቲያን እዞም ቅዱሳት ስርዓታት ምስጢራት ትብሎም፣ ምኽንያቱ ኣምላኽ ጸጋኡ ብእኦም ስለ ዝህብ። ጥምቀትን ቅዱስ ቁርባንን ኣብ ሓሙሽተ ምስጢራት እምነትን ኣብ ሸውዓተ ምስጢራትን ይርከቡ።',
+    sacraments: [
+      ['ጥምቀት', 'ብማይን መንፈስ ቅዱስን ሓድሽ ልደት፣ ናብ ህይወት ቤተ ክርስቲያን።'],
+      ['ሜሮን', 'እቲ ዝተጠመቐ ሰብ ብቅዱስ ሜሮን ተቐብአ ናይ መንፈስ ቅዱስ ህያብ ይሕተም።'],
+      ['ቅዱስ ቁርባን', 'እሙናት ኣብ ቅዳሴ ስጋን ደምን ክርስቶስ ይቕበሉ።'],
+      ['ንስሓ', 'ብንስሓን ኑዛዜን እሙናት ምሕረትን ዕርቅን ይደልዩ።'],
+      ['ቅብኣት ሕሙማት', 'ቤተ ክርስቲያን ንሕሙማት ትጽልየሎምን ትቐብኦምን፣ ምሕረት፣ ፈውስን ሓይልን ካብ ኣምላኽ ትልምን።'],
+      ['ተኽሊል መርዓ', 'ቤተ ክርስቲያን ሓድነት ሰብኣይን ሰበይትን ትባርኽ፣ ናብ ክርስቶስ ዝተመርሐ ሓባራዊ ህይወቶም ድማ ትድግፍ።'],
+      ['ስርዓተ ክህነት', 'ብምስያም ኤጲስቆጶስ ካህናት ንቤተ ክርስቲያን ከገልግሉ ይፍለዩ።'],
+    ],
+    scriptureTitle: 'ቅዱሳት መጻሕፍቲ & ስርዓተ ሓዋርያት',
+    scriptureText: 'ኢትዮጵያዊት ኦርቶዶክስ ተዋሕዶ ቤተ ክርስቲያን ብባህሊ 81 መጻሕፍቲ ኣብ ቀኖና መጽሓፍ ቅዱሳ ትቖጽር። ቤተ ክርስቲያን ንቅዱሳት መጻሕፍቲ ኣብ እቲ ዝተቐበለቶ ስርዓተ ሓዋርያት፣ ብትምህርቲ፣ ኣምልኾን ህይወት ቅዱሳንን ትርድኦ።',
+    saintsTitle: 'ቅድስት ማርያምን ቅዱሳንን',
+    saintsText: 'ንቅድስት ማርያም ከም ኣደ ኣምላኽ ነኽብራ፣ ጸሎታ ድማ ንልምን። ንቅዱሳን እውን ነኽብሮምን ምልጃኦም ንልምንን። ቤተ ክርስቲያንና ንቅድስት ማርያምን ኣቡነ ኣራጋዊን ዝተወፈየት እያ።',
+    livingTitle: 'እምነትና ብህይወት ምንባር',
+    living: [
+      ['ቅዳሴ', 'ኣብ ቅዳሴ ማሕበረሰብ ንጸሎት፣ መዝሙር፣ ንባብ ቅዱሳት መጻሕፍቲን ቁርባንን ይእከብ።'],
+      ['ጸሎትን ጾምን', 'ጾም ምስ ጸሎት፣ ንስሓን ንኻልኦት ምክንኻንን ይኸይድ። ቤተ ክርስቲያን ኣብ መብዛሕቲ ክፋል ዓመት ረቡዕን ዓርብን ትጾም፣ ከም ዓብዪ ጾምን ጾመ ልደትን ዝኣመሰሉ ወቕትታት እውን ትሕሉ።'],
+      ['በዓላትን ኣገልግሎትን', 'ብበዓላት ከም ፋሲካ፣ ልደትን ጥምቀትን እምነት ትንሳኤ፣ ልደትን ጥምቀትን ክርስቶስ ትዝክር። ህይወት እምነት ብምቕባል ኣጋይሽ፣ ክርስቲያናዊ ትምህርቲን ምክንኻን ጎረባብትን ትቕጽል።'],
+    ],
+    furtherTitle: 'ተወሳኺ ንባብ',
+    visitTitle: 'በጽሑና ወይ ሕቶ ሕተቱ',
+    visitText: 'ኣብ ኣትላንታ ተጸንበሩና ወይ ብዛዕባ ኣምልኾ፣ ምስጢራት ወይ ክርስቲያናዊ ትምህርቲ ሕቶ እንተሃልዩኩም ንቤተ ክርስቲያን ርኸቡ።',
+  },
+};
 
 const seasonalPrograms = [
   'Great Lent, Holy Week, & Fasika',
@@ -128,7 +183,7 @@ function App() {
   const [formStatus, setFormStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
   const text = translations[language];
   const localizedMinistries = language === 'ti' ? ministriesTi : ministries;
-  const localizedBeliefs = language === 'ti' ? beliefsTi : beliefs;
+  const faith = faithContent[language];
   const localizedSeasonalPrograms = language === 'ti' ? seasonalProgramsTi : seasonalPrograms;
   const localizedGivingFunds = language === 'ti' ? givingFundsTi : givingFunds;
   const localizedGallery = language === 'ti' ? galleryTi : gallery;
@@ -234,12 +289,53 @@ function App() {
         </section>
 
         <section id="faith" className="section">
-          <div className="wrap">
+          <div className="wrap faith-content">
             <p className="section-num">02</p>
             <h2>{text.faithTitle}</h2>
-            <p className="muted">{text.faithIntro}</p>
-            <div className="grid">
-              {localizedBeliefs.map(([title, body]) => <article className="card" key={title}><h3>{title}</h3><p>{body}</p></article>)}
+            <article className="faith-intro">
+              <h3>{faith.traditionTitle}</h3>
+              <p>{faith.traditionText}</p>
+            </article>
+
+            <div className="faith-block">
+              <h3>{faith.pillarsTitle}</h3>
+              <p className="muted">{faith.pillarsIntro}</p>
+              <div className="grid">
+                {faith.pillars.map(([title, body]) => <article className="card" key={title}><h4>{title}</h4><p>{body}</p></article>)}
+              </div>
+            </div>
+
+            <div className="faith-block">
+              <h3>{faith.sacramentsTitle}</h3>
+              <p className="muted">{faith.sacramentsIntro}</p>
+              <div className="grid">
+                {faith.sacraments.map(([title, body]) => <article className="card" key={title}><h4>{title}</h4><p>{body}</p></article>)}
+              </div>
+            </div>
+
+            <div className="faith-block faith-two-column">
+              <article className="card">
+                <h3>{faith.scriptureTitle}</h3>
+                <p>{faith.scriptureText}</p>
+              </article>
+              <article className="card">
+                <h3>{faith.saintsTitle}</h3>
+                <p>{faith.saintsText}</p>
+              </article>
+            </div>
+
+            <div className="faith-block">
+              <h3>{faith.livingTitle}</h3>
+              <div className="grid">
+                {faith.living.map(([title, body]) => <article className="card" key={title}><h4>{title}</h4><p>{body}</p></article>)}
+              </div>
+            </div>
+
+            <div className="faith-block faith-further">
+              <p className="eyebrow">{faith.furtherTitle}</p>
+              <h3>{faith.visitTitle}</h3>
+              <p>{faith.visitText}</p>
+              <a className="btn" href="#contact">{text.navContact}</a>
             </div>
           </div>
         </section>
