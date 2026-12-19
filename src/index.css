@@ -102,17 +102,20 @@ figure { margin: 0; }
 .section-cta a:hover { text-decoration: underline; }
 
 /* Faith */
-.faith-intro { max-width: 60rem; margin: 2rem 0 3rem; padding: 1.3rem 1.5rem; border-left: 3px solid var(--gold); background: #f3ecdd; }
-.faith-intro h3 { margin: 0 0 .55rem; }
-.faith-intro p { margin: 0; max-width: 68ch; }
-.faith-block { margin-top: 3rem; }
-.faith-block > h3 { margin-bottom: .55rem; }
-.faith-block > .grid { margin-top: 1.2rem; }
-.card h4 { margin: .1rem 0 .6rem; font-family: 'Playfair Display', serif; font-size: 1.3rem; line-height: 1.2; }
-.faith-two-column { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-.faith-further { padding: 1.4rem 1.5rem; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.faith-further h3 { margin: .35rem 0 .5rem; }
-.faith-further .btn { margin-top: .5rem; }
+.faith-hero { padding: clamp(3rem, 9vw, 6rem) 0; color: var(--white); background: linear-gradient(90deg, rgba(16, 41, 33, .93) 0%, rgba(16, 41, 33, .78) 53%, rgba(16, 41, 33, .18) 100%), url('/images/Picture6_Tsion_Mariam.jpg') center 33% / cover, var(--green-deep); }
+.faith-hero h1 { max-width: 780px; font-size: clamp(2.75rem, 7vw, 5.3rem); }
+.faith-hero p:last-child { max-width: 660px; font-size: 1.13rem; }
+.faith-hero .eyebrow { color: var(--gold-soft); }
+.topic-nav { display: flex; gap: 1.1rem; align-items: center; flex-wrap: wrap; padding: 1rem 0; }
+.topic-nav a { font-size: .95rem; text-decoration: none; }
+.topic-nav a:hover { text-decoration: underline; }
+.faith-copy { max-width: 66ch; }
+.faith-list { display: grid; gap: .75rem; }
+.faith-list details { margin-top: 0; background: var(--white); border-color: #ded5c4; padding: 1rem 1.2rem; }
+.faith-list p { margin: .7rem 0 0; }
+.reading li { margin: .45rem 0; }
+.reading a, #worship-life .card a { color: #6d4f1d; font-weight: 650; text-underline-offset: 3px; }
+.reading a:hover, #worship-life .card a:hover { text-decoration: underline; }
 
 /* Details / FAQ */
 details { margin-top: .75rem; padding: 1rem 1.2rem; background: var(--white); border: 1px solid #e1d1c0; border-radius: 4px; }
@@ -174,7 +177,6 @@ details[open] summary { margin-bottom: .2rem; }
 
 @media (max-width: 680px) {
   .split { grid-template-columns: 1fr; }
-  .faith-two-column { grid-template-columns: 1fr; }
   .section { padding: 2.7rem 0; }
   .header-bar { align-items: flex-start; }
   .header-tools { gap: .5rem; }
@@ -190,6 +192,8 @@ details[open] summary { margin-bottom: .2rem; }
   .hero { min-height: 37rem; padding: 5rem 0; }
   .hero-photo { object-position: 60% 38%; }
   .hero:before { background: linear-gradient(90deg, rgba(14, 51, 40, .97) 0%, rgba(14, 51, 40, .8) 72%, rgba(14, 51, 40, .44) 100%); }
+  .faith-hero { background-image: linear-gradient(90deg, rgba(16, 41, 33, .91), rgba(16, 41, 33, .66)), url('/images/Picture6_Tsion_Mariam.jpg'); background-position: center, 60% 38%; }
+  .topic-nav { gap: .8rem; }
   .hero-copy { padding-left: 0; }
   .hero-copy h1 { font-size: clamp(3.5rem, 15vw, 5rem); }
   .actions { align-items: flex-start; flex-direction: column; gap: 1.25rem; }

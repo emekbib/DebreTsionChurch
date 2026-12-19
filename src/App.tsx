@@ -103,6 +103,49 @@ const faithContent = {
   },
 };
 
+const faithNavigation = {
+  en: {
+    heroEyebrow: 'Our faith',
+    heroLine1: 'Ethiopian Orthodox',
+    heroLine2: 'Tewahedo',
+    pillars: 'Five Pillars',
+    sacraments: 'Seven Sacraments',
+    scripture: 'Scripture',
+    worship: 'Worship & fasting',
+    reading: 'Further reading',
+    schedule: 'See the parish schedule',
+    fasting: 'Ask a priest about fasting',
+    seasonal: 'See seasonal programs',
+    livingLinks: ['See the parish schedule', 'Ask a priest about fasting', 'See seasonal programs'],
+    furtherLinks: [
+      ['Ethiopian Orthodox Tewahedo Church · The Faith of the Church', 'https://www.ethiopianorthodox.org/english/faith.html'],
+      ['Ethiopian Orthodox Tewahedo Church · Worship and fasting', 'https://www.ethiopianorthodox.org/english/ethiopian/worship.html'],
+      ['Saint George Ethiopian Orthodox Tewahedo Church · Our Faith', 'https://www.saintgeorgeeotc.org/our-faith'],
+      ['St. Mary’s Ethiopian Orthodox Tewahedo Church · The Seven Sacraments', 'https://www.ethiopianorthodoxchurch.org/services'],
+    ],
+  },
+  ti: {
+    heroEyebrow: 'እምነትና',
+    heroLine1: 'ኢትዮጵያዊት ኦርቶዶክስ',
+    heroLine2: 'ተዋሕዶ',
+    pillars: 'ሓሙሽተ መሰረታዊ እምነታት',
+    sacraments: 'ሸውዓተ ምስጢራት',
+    scripture: 'ቅዱሳት መጻሕፍቲ',
+    worship: 'ኣምልኾን ጾምን',
+    reading: 'ተወሳኺ ንባብ',
+    schedule: 'መደብ ቤተ ክርስቲያን ርአ',
+    fasting: 'ብዛዕባ ጾም ካህን ሕተቱ',
+    seasonal: 'ወቕታዊ መደባት ርአ',
+    livingLinks: ['መደብ ቤተ ክርስቲያን ርአ', 'ብዛዕባ ጾም ካህን ሕተቱ', 'ወቕታዊ መደባት ርአ'],
+    furtherLinks: [
+      ['እምነት ኢትዮጵያዊት ኦርቶዶክስ ተዋሕዶ', 'https://www.ethiopianorthodox.org/english/faith.html'],
+      ['ኣምልኾን ጾምን ቤተ ክርስቲያን', 'https://www.ethiopianorthodox.org/english/ethiopian/worship.html'],
+      ['እምነት ቤተ ክርስቲያን ቅዱስ ጊዮርጊስ', 'https://www.saintgeorgeeotc.org/our-faith'],
+      ['ሸውዓተ ምስጢራት ቤተ ክርስቲያን ቅድስት ማርያም', 'https://www.ethiopianorthodoxchurch.org/services'],
+    ],
+  },
+};
+
 const seasonalPrograms = [
   'Great Lent, Holy Week, & Fasika',
   'Advent Fast & Genna',
@@ -184,6 +227,7 @@ function App() {
   const text = translations[language];
   const localizedMinistries = language === 'ti' ? ministriesTi : ministries;
   const faith = faithContent[language];
+  const faithNav = faithNavigation[language];
   const localizedSeasonalPrograms = language === 'ti' ? seasonalProgramsTi : seasonalPrograms;
   const localizedGivingFunds = language === 'ti' ? givingFundsTi : givingFunds;
   const localizedGallery = language === 'ti' ? galleryTi : gallery;
@@ -288,56 +332,95 @@ function App() {
           </div>
         </section>
 
-        <section id="faith" className="section">
-          <div className="wrap faith-content">
-            <p className="section-num">02</p>
-            <h2>{text.faithTitle}</h2>
-            <article className="faith-intro">
-              <h3>{faith.traditionTitle}</h3>
+        <section id="faith" className="faith-page">
+          <div className="faith-hero">
+            <div className="wrap">
+              <p className="eyebrow">{faithNav.heroEyebrow}</p>
+              <h1>{faithNav.heroLine1}<br />{faithNav.heroLine2}</h1>
               <p>{faith.traditionText}</p>
-            </article>
+            </div>
+          </div>
 
-            <div className="faith-block">
-              <h3>{faith.pillarsTitle}</h3>
-              <p className="muted">{faith.pillarsIntro}</p>
-              <div className="grid">
-                {faith.pillars.map(([title, body]) => <article className="card" key={title}><h4>{title}</h4><p>{body}</p></article>)}
+          <div className="strip">
+            <nav className="wrap topic-nav" aria-label="Faith topics">
+              <a href="#pillars">{faithNav.pillars}</a>
+              <a href="#sacraments">{faithNav.sacraments}</a>
+              <a href="#scripture">{faithNav.scripture}</a>
+              <a href="#worship-life">{faithNav.worship}</a>
+              <a href="#reading">{faithNav.reading}</a>
+            </nav>
+          </div>
+
+          <section className="section" id="pillars">
+            <div className="wrap split">
+              <div>
+                <h2>{faith.pillarsTitle}</h2>
+                <p className="faith-copy">{faith.pillarsIntro}</p>
+              </div>
+              <div className="faith-list">
+                {faith.pillars.map(([title, body], index) => (
+                  <details key={title} open={index === 0}>
+                    <summary>{title}</summary>
+                    <p>{body}</p>
+                  </details>
+                ))}
               </div>
             </div>
+          </section>
 
-            <div className="faith-block">
-              <h3>{faith.sacramentsTitle}</h3>
-              <p className="muted">{faith.sacramentsIntro}</p>
+          <section className="section" id="sacraments">
+            <div className="wrap">
+              <h2>{faith.sacramentsTitle}</h2>
+              <p className="faith-copy">{faith.sacramentsIntro}</p>
               <div className="grid">
-                {faith.sacraments.map(([title, body]) => <article className="card" key={title}><h4>{title}</h4><p>{body}</p></article>)}
+                {faith.sacraments.map(([title, body]) => <article className="card" key={title}><h3>{title}</h3><p>{body}</p></article>)}
               </div>
             </div>
+          </section>
 
-            <div className="faith-block faith-two-column">
-              <article className="card">
-                <h3>{faith.scriptureTitle}</h3>
+          <section className="section" id="scripture">
+            <div className="wrap split">
+              <div>
+                <h2>{faith.scriptureTitle}</h2>
                 <p>{faith.scriptureText}</p>
-              </article>
+              </div>
               <article className="card">
                 <h3>{faith.saintsTitle}</h3>
                 <p>{faith.saintsText}</p>
               </article>
             </div>
+          </section>
 
-            <div className="faith-block">
-              <h3>{faith.livingTitle}</h3>
+          <section className="section" id="worship-life">
+            <div className="wrap">
+              <h2>{faith.livingTitle}</h2>
               <div className="grid">
-                {faith.living.map(([title, body]) => <article className="card" key={title}><h4>{title}</h4><p>{body}</p></article>)}
+                {faith.living.map(([title, body], index) => (
+                  <article className="card" key={title}>
+                    <h3>{title}</h3>
+                    <p>{body}</p>
+                    <a href={index === 0 ? '#worship' : index === 1 ? '#contact' : '#events'}>{faithNav.livingLinks[index]}</a>
+                  </article>
+                ))}
               </div>
             </div>
+          </section>
 
-            <div className="faith-block faith-further">
-              <p className="eyebrow">{faith.furtherTitle}</p>
-              <h3>{faith.visitTitle}</h3>
-              <p>{faith.visitText}</p>
-              <a className="btn" href="#contact">{text.navContact}</a>
+          <section className="section" id="reading">
+            <div className="wrap split">
+              <div>
+                <h2>{faith.furtherTitle}</h2>
+                <ul className="reading">
+                  {faithNav.furtherLinks.map(([label, href]) => <li key={href}><a href={href} target="_blank" rel="noreferrer">{label}</a></li>)}
+                </ul>
+              </div>
+              <article className="card">
+                <h3>{faith.visitTitle}</h3>
+                <p>{faith.visitText}</p>
+                <a className="btn" href="#visit">{text.planVisit}</a>
+              </article>
             </div>
-          </div>
+          </section>
         </section>
 
         <section id="worship" className="section">
